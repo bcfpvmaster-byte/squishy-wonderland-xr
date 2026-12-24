@@ -1,10 +1,10 @@
 # VibeLab 发布配置（上传时执行 pico-release init/add/commit 会自动补全或校验 app.id 与 commit_sha）
 app:
   id: "7722663420020998144"
-  name: 圣诞捏捏奇境
-  slogan: 33款逼真蜡壳捏捏乐，碎壳飞溅二次碾碎，彩色透视下手势解压
+  name: 圣诞捏捏奇境XR
+  slogan: 捏捏乐直接托在手心玩！捏拉揉压全手势、眼动辅助瞄准，彩色透视解压
   description: |
-    《圣诞捏捏奇境》是一款为 PICO 空间平台打造的 3D 解压捏捏乐游戏，支持全手势交互与彩色透视（VST）环境叠加游玩。
+    《圣诞捏捏奇境XR》是一款为 PICO 空间平台打造的真手托交互 3D 捏捏乐：捏捏乐直接放在手心跟随手掌移动，双手配合捏、拉、揉、搓，支持眼动追踪辅助瞄准与彩色透视（VST）叠加游玩。
     1. 33 款可捏玩具：咸鸭蛋、爆浆芒果、双层巨无霸汉堡、猫爪、吐司、胡萝卜等 29 款经典，加圣诞平安果、姜饼人、热红酒流心、雪花奶皮 4 款圣诞限定。
     2. 逼真蜡壳与软体物理：Voronoi 分区蜡壳受捏开裂变黑、整块剥落飞溅；内部软芯体积守恒挤压变形、慢回弹并保留塑性捏痕，揉捏还会浮现大理石纹。
     3. 爆浆流心与托盘玩法：蛋黄红油、芒果浆、珍珠奶茶等多种内馅爆浆流淌并聚成浆滩；碎片弹飞到白瓷/胡桃木/硅胶三种材质托盘上发出不同立体声回响，还能二次碾碎成渣获取解压积分，或把碎壳嵌回软芯。
@@ -28,7 +28,7 @@ version:
   notes: 1.1.0 交互大升级：捏捏乐直接托在手掌心上跟随手部移动（智能跟手/左托/右托/悬浮四档），强化双指捏合拉伸剥壳与掌心揉压识别，支持指尖触点光球、眼动追踪注视光点与眼看哪捏哪吸附，新增随手速变化的湿黏揉捏循环音效与松手回弹音效。
 build:
   # TODO: 上传前替换为你的 GitHub 仓库地址（VibeLab 云端将从该仓库按 commit SHA 拉取 Android Spatial 源码构建）
-  repo_url: https://github.com/bcfpvmaster-byte/squishy-wonderland
+  repo_url: https://github.com/bcfpvmaster-byte/squishy-wonderland-xr
   repo_visibility: public
   tech_stack: android_spatial
   ai_tool: Trae CLI

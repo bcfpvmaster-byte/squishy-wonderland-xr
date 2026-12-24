@@ -10,7 +10,7 @@ android {
     buildToolsVersion = "35.0.0"
 
     defaultConfig {
-        applicationId = "com.example.squishywonderland.p7f3a9c2e"
+        applicationId = "com.example.squishywonderlandxr.p7f3a9c2e"
         minSdk = 35
         targetSdk = 35
         versionCode = 2
