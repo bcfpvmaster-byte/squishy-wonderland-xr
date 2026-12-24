@@ -1,6 +1,5 @@
 # VibeLab 发布配置（上传时执行 pico-release init/add/commit 会自动补全或校验 app.id 与 commit_sha）
 app:
-  id: "7722663420020998144"
   name: 圣诞捏捏奇境XR
   slogan: 捏捏乐直接托在手心玩！捏拉揉压全手势、眼动辅助瞄准，彩色透视解压
   description: |
